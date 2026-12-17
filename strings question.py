@@ -32,7 +32,12 @@ print(s[0:8:2])
 #print(s[0]='X')
 #since we cannot alter the string because it is immutable so we slice and concate
 
-a="gstarking"
+'''a="gstarking"
 print(a[1:-1])
 b="king"
-print(b[1:-1])
+print(b[1:-1])'''
+
+
+#reverse a string
+n="Master"
+print(n[: :-1])
