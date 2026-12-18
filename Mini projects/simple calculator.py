@@ -1,0 +1,8 @@
+num1=float(input("enter the num1: "))
+num2=float(input("enter the num2: "))
+print("the sum of num1 and num2 is: ",num1+num2)
+print("the difference of num1 and num2 is: ",num1-num2)
+print("the product of num1 and num2 is: ",num1*num2)
+print("the quotient of num1 and num2 is: ",num1/num2)
+print("the power of num1 and num2 is: ",num1**num2)
+print("the floor division of num1 and num2 is: ",num1//num2)

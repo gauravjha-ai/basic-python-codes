@@ -53,7 +53,7 @@ celsius_temp = float(input("Enter the temperature in Celsius: "))
 fahrenheit = (celsius_temp * 9/5) + 32
 print(f"The temperature in Fahrenheit is: {fahrenheit:.2f}")
 '''
-total_seconds = int(input("Enter seconds: "))
+'''total_seconds = int(input("Enter seconds: "))
 
 hours = total_seconds // 3600
 remaining = total_seconds % 3600
@@ -61,5 +61,5 @@ minutes = remaining // 60
 seconds = remaining % 60
 
 print(hours, "hours", minutes, "minutes", seconds, "seconds")
-
+'''
 
